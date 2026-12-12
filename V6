@@ -1,9 +1,5 @@
 {
-  "has_update": true,
-  "force_update": false,
-  "latest_version_code": 10,
-  "latest_version_name": "2.0.0",
-  "title": "Có bản cập nhật mới",
-  "message": "Đã cập nhật giao diện, tối ưu hiệu năng và sửa lỗi.",
-  "update_url": "https://t.me/jestercrackmod"
+  "show": true,
+  "title": "Tham gia kênh Telegram",
+  "telegram": "https://t.me/jestercrackmod"
 }
